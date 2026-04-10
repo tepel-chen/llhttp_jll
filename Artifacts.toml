@@ -1,0 +1,7 @@
+[libllhttp]
+git-tree-sha1 = "4ef36a32dffc4f41329a001a2efbed8bd92824ac"
+lazy = true
+
+[[libllhttp.download]]
+url = "https://github.com/tepel-chen/llhttp_jll/releases/download/v9.3.1+0/libllhttp-v9.3.1-x86_64-linux-gnu.tar.gz"
+sha256 = "d630a214d252ba0166ba753b89cadc4a65af696735fe1a641afff1cc2a04cc7c"

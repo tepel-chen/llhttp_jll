@@ -1,13 +1,17 @@
-name = "LlhttpWrapper"
-uuid = "ff505530-5209-4b0e-961a-6595a444b7ab"
-authors = ["t-chen <tepelchen501@gmail.com> and contributors"]
-version = "1.0.0-DEV"
+name = "llhttp_jll"
+uuid = "8f726987-6585-45e4-bb83-75901d7f3707"
+authors = ["tchen <tepelchen501@gmail.com> and contributors"]
+version = "9.3.1+0"
 
-[compat]
-julia = "1.10.10"
+[deps]
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [targets]
 test = ["Test"]
+
+[compat]
+Artifacts = "1.3.0"
